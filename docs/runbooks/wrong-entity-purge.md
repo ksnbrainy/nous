@@ -48,7 +48,7 @@ A purge then deletes the real story the slug is named for. Fix those with
    About 20 minutes for 40 companies. The step summary has a table; the JSON
    lists `purged_titles` ("headline — other entity") per company.
 2. **Review.** For anything surprising, read the live profile:
-   `curl https://nous-umber.vercel.app/c/<slug>.md` (404 means excluded).
+   `curl https://nous-bnsk.vercel.app/c/<slug>.md` (404 means excluded).
    - A would-purge headline that names the company directly ("Linx Security
      raises $50M") is usually a **homonym profile**. If the profile is a
      different same-name company (a Chicago camera installer at

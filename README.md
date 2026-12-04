@@ -1,6 +1,6 @@
 # nous
 
-**Live site: [nous-umber.vercel.app](https://nous-umber.vercel.app)**
+**Live site: [nous-bnsk.vercel.app](https://nous-bnsk.vercel.app)**
 
 nous is a free, public-facing site for discovering and reading about US software
 startups. It aggregates VC portfolio listings, funding news, and public web
