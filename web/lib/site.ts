@@ -3,7 +3,7 @@
 
 export const SITE_NAME = "nous";
 
-const REPO_URL = "https://github.com/kasenteoh/nous";
+const REPO_URL = "https://github.com/ksnbrainy/nous";
 
 /**
  * Canonical origin for absolute URLs (sitemap, robots, JSON-LD, metadataBase).
